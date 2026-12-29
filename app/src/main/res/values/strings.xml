@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TinyASR Voice</string>
+    <string name="accessibility_service_label">TinyASR Voice Typing</string>
+    <string name="accessibility_service_desc">Inserts live English and Persian voice transcription into the focused text field when you tap the floating capsule.</string>
+    <string name="notif_channel_name">TinyASR Floating Capsule</string>
+    <string name="notif_title">TinyASR Voice is ready</string>
+    <string name="notif_listening">Listening…</string>
+</resources>

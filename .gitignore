@@ -1,0 +1,11 @@
+.gradle/
+build/
+app/build/
+app/src/main/cpp/tinyasr/
+app/src/main/cpp/prebuilt/
+app/src/main/assets/models/
+local.properties
+*.apk
+*.aab
+.idea/
+*.iml
